@@ -159,7 +159,7 @@ Use `/help` or `,help` to see all available commands!
 
 ## 👨‍💻 Development Credits
 
-**Developer**: [itsfizys](https://itsfiizys.com)
+**Developer**: [shinoholic](https://shino.bond)
 
 **Support Server**: [AeroX Dev](https://discord.gg/8wfT8SfB5Z)
 
@@ -201,9 +201,9 @@ Found a bug or have a suggestion?
 
 ## 🔗 Links
 
-- **Developer Website**: [itsfiizys.com](https://itsfiizys.com)
+- **Developer Website**: [shino.bond](https://shino.bond)
 - **Support Server**: [discord.gg/8wfT8SfB5Z](https://discord.gg/8wfT8SfB5Z)
 
 ---
 
-Made with ❤️ by itsfizys | AeroX Development Team
+Made with ❤️ by shinoholic | AeroX Development Team
